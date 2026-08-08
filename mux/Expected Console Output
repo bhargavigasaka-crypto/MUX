@@ -1,0 +1,28 @@
+S1 S0 | Y
+---------
+0  0 | 0
+0  1 | 1
+1  0 | 0
+1  1 | 1
+
+# Truth Table
+S1	S0 Selected Input	Output (Y)
+0	0	I0	              I0
+0	1	I1	              I1
+1	0	I2	              I2
+1	1	I3	              I3
+
+For the testbench inputs:
+
+I0 = 0
+I1 = 1
+I2 = 0
+I3 = 1
+
+The output is:
+
+S1	S0	Y
+0	0	0
+0	1	1
+1	0	0
+1	1	1
